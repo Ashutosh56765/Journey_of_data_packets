@@ -1,0 +1,6 @@
+{
+  "name": "Journey of Data Packets",
+  "description": "Interactive futuristic networking simulator visualizing real-time packet travel, delays, loss, retransmissions, reassembly, interactive topology, live telemetry dashboard, and protocol inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
